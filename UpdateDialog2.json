@@ -49,8 +49,8 @@
   },
 
   "proxy.browser.unblock.sites.proxybrowser.unblocksites": {
-    "version_code": 306,
-    "version_name": "6.0.5"
+    "version_code": 309,
+    "version_name": "6.0.8"
   },
 
   "com.skyjos.apps.fileexplorerfree": {
@@ -80,8 +80,8 @@
   },
 
   "studio.muggle.chatboost": {
-    "version_code": 300500248,
-    "version_name": "3.40.0"
+    "version_code": 300500254,
+    "version_name": "3.44.0"
   },
 
   "com.pengyou.videodownloader": {
@@ -149,8 +149,8 @@
   },
 
   "com.akira.material": {
-    "version_code": 91,
-    "version_name": "1.78"
+    "version_code": 93,
+    "version_name": "1.8"
   },
 
   "com.babg.dialx": {
@@ -275,8 +275,8 @@
   },
 
   "com.giamping.v2rayex": {
-    "version_code": 20261120,
-    "version_name": "20261120"
+    "version_code": 20261131,
+    "version_name": "20261131"
   },
 
   "com.dajiu.stay": {
@@ -285,8 +285,8 @@
   },
 
   "com.gorillasoftware.everyproxy": {
-    "version_code": 138,
-    "version_name": "21.0.5"
+    "version_code": 139,
+    "version_name": "21.1.0"
   },
 
   "kha.prog.mikrotik": {
@@ -311,13 +311,13 @@
   },
 
   "com.oh.bro": {
-    "version_code": 256,
-    "version_name": "256"
+    "version_code": 260,
+    "version_name": "260"
   },
 
   "com.dong.multirun": {
-    "version_code": 58,
-    "version_name": "1.0.58.20"
+    "version_code": 60,
+    "version_name": "1.0.60.20"
   },
 
   "com.mtmtunnel.lite": {
@@ -336,8 +336,8 @@
   },
 
   "water.eject.speaker.cleaner": {
-    "version_code": 61,
-    "version_name": "1.29.0"
+    "version_code": 67,
+    "version_name": "1.30.0"
   },
 
   "by.green.tuber": {
@@ -351,8 +351,8 @@
   },
 
   "com.luckydeveloper.apkshare": {
-    "version_code": 168,
-    "version_name": "5.16.23"
+    "version_code": 169,
+    "version_name": "5.16.24"
   },
 
   "com.codex.torrentx": {
@@ -366,8 +366,8 @@
   },
 
   "com.giamping.socks5": {
-    "version_code": 20261120,
-    "version_name": "20261120"
+    "version_code": 20261131,
+    "version_name": "20261131"
   },
 
   "com.giamping.gpvpn": {
@@ -386,8 +386,8 @@
   },
 
   "com.biomes.vanced": {
-    "version_code": 90681145,
-    "version_name": "5.6.81.145"
+    "version_code": 90681184,
+    "version_name": "5.6.81.184"
   },
 
   "open.chat.gpt.aichat.bot.free.app": {
@@ -447,8 +447,8 @@
   },
 
   "com.pengyou.cloneapp": {
-    "version_code": 841,
-    "version_name": "4.2.5"
+    "version_code": 847,
+    "version_name": "4.2.6"
   },
 
   "com.AFG.internetspeedmeter": {
@@ -457,8 +457,8 @@
   },
 
   "audioeditor.musiceditor.soundeditor.songeditor": {
-    "version_code": 10206,
-    "version_name": "2.01.65.1014"
+    "version_code": 10208,
+    "version_name": "2.01.66.1119"
   },
 
   "org.picquantmedia.grafika": {
@@ -563,8 +563,8 @@
   },
 
   "com.iexamcenter.calendarweather": {
-    "version_code": 745,
-    "version_name": "6.0.4"
+    "version_code": 754,
+    "version_name": "6.0.5"
   },
 
   "com.gilby.fileexplorer": {
@@ -573,8 +573,8 @@
   },
 
   "com.aplications.main.torobid": {
-    "version_code": 5073,
-    "version_name": "10.0.7.3"
+    "version_code": 5078,
+    "version_name": "10.0.7.8"
   },
 
   "com.iptools.networkmanager.pk": {
@@ -583,8 +583,8 @@
   },
 
   "com.codedac.clipboard": {
-    "version_code": 182,
-    "version_name": "10.21.1"
+    "version_code": 185,
+    "version_name": "10.23.0"
   },
 
   "com.codedac.volumebooster": {
@@ -593,18 +593,18 @@
   },
 
   "app.notedraft.noteall": {
-    "version_code": 24,
-    "version_name": "1.5.1"
+    "version_code": 26,
+    "version_name": "1.5.3"
   },
 
   "com.bottomnotifications.app": {
-    "version_code": 54,
-    "version_name": "3.1"
+    "version_code": 55,
+    "version_name": "3.2"
   },
 
   "com.edgevpn.secure.proxy.unblock": {
-    "version_code": 80,
-    "version_name": "1.7.9"
+    "version_code": 84,
+    "version_name": "1.8.3"
   },
 
   "com.ideastocode.nonet": {
@@ -698,8 +698,8 @@
   },
 
   "ax.filemanager.android.files.fileexplorer.folder": {
-    "version_code": 260906318,
-    "version_name": "2026.11.22"
+    "version_code": 260906322,
+    "version_name": "2026.11.28"
   },
 
   "com.appplanex.qrcodegeneratorscanner": {
@@ -718,13 +718,13 @@
   },
 
   "com.frack.spotiqten": {
-    "version_code": 174,
-    "version_name": "T.15.5.0"
+    "version_code": 178,
+    "version_name": "T.15.9.0"
   },
 
   "pamiesolutions.blacklistcall": {
-    "version_code": 276,
-    "version_name": "19.13.2"
+    "version_code": 281,
+    "version_name": "19.13.7"
   },
 
   "drawing.trace.sketch.draw.anything": {
@@ -798,7 +798,7 @@
   },
 
   "com.tqz.appinf": {
-    "version_code": 11504,
+    "version_code": 11505,
     "version_name": "1.1.5"
   },
 
@@ -918,13 +918,13 @@
   },
 
   "com.droidnova.notificationhistory": {
-    "version_code": 32,
-    "version_name": "1.32"
+    "version_code": 36,
+    "version_name": "1.36"
   },
 
   "com.droidnova.clipboardhistory": {
-    "version_code": 57,
-    "version_name": "1.57"
+    "version_code": 60,
+    "version_name": "1.60"
   },
 
   "do.multiple.cloner": {
@@ -938,8 +938,8 @@
   },
 
   "com.jrzheng.supervpnpayment": {
-    "version_code": 72,
-    "version_name": "2.1.2"
+    "version_code": 74,
+    "version_name": "2.1.4"
   },
 
   "de.softxperience.android.noteeverything": {
@@ -948,8 +948,8 @@
   },
 
   "com.ongaku": {
-    "version_code": 220,
-    "version_name": "6.23.3-220"
+    "version_code": 221,
+    "version_name": "6.24.0-221"
   },
 
   "net.kreosoft.android.mydiary": {
@@ -1128,13 +1128,13 @@
   },
 
   "com.multispace.appcloner": {
-    "version_code": 38,
-    "version_name": "1.0.32"
+    "version_code": 39,
+    "version_name": "1.0.33"
   },
 
   "com.pstore.savelocations": {
-    "version_code": 97,
-    "version_name": "3.2.5"
+    "version_code": 99,
+    "version_name": "3.2.7"
   },
 
   "compass.flashlight.speedometer": {
@@ -1180,5 +1180,30 @@
   "iptv.smart.xciptv.xtream.m3u.player.live.tv.channels": {
     "version_code": 19,
     "version_name": "1.14.0"
+  },
+
+  "com.shan.sockettool": {
+    "version_code": 31,
+    "version_name": "1.3.0"
+  },
+
+  "com.automessageforwhatsapp.whatsappmessagescheduler": {
+    "version_code": 93,
+    "version_name": "1.7.46"
+  },
+
+  "com.pradhyu.alltoolseveryutility": {
+    "version_code": 123,
+    "version_name": "5.6"
+  },
+
+  "gallery.ai.photoeditor": {
+    "version_code": 45,
+    "version_name": "1.4.3"
+  },
+
+  "br.com.mundovalor.musica": {
+    "version_code": 33,
+    "version_name": "1.0.32"
   }
 }
