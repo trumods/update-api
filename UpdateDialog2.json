@@ -149,7 +149,7 @@
   },
 
   "com.akira.material": {
-    "version_code": 93,
+    "version_code": 94,
     "version_name": "1.8"
   },
 
@@ -265,8 +265,8 @@
   },
 
   "multi.parallel.dualspace.cloner": {
-    "version_code": 4220,
-    "version_name": "4.2.20.1116"
+    "version_code": 4280,
+    "version_name": "4.2.80.1129"
   },
 
   "com.free.vpn.super.hotspot.open": {
@@ -275,8 +275,8 @@
   },
 
   "com.giamping.v2rayex": {
-    "version_code": 20261131,
-    "version_name": "20261131"
+    "version_code": 20261202,
+    "version_name": "20261202"
   },
 
   "com.dajiu.stay": {
@@ -311,8 +311,8 @@
   },
 
   "com.oh.bro": {
-    "version_code": 260,
-    "version_name": "260"
+    "version_code": 261,
+    "version_name": "261"
   },
 
   "com.dong.multirun": {
@@ -366,8 +366,8 @@
   },
 
   "com.giamping.socks5": {
-    "version_code": 20261131,
-    "version_name": "20261131"
+    "version_code": 20261202,
+    "version_name": "20261202"
   },
 
   "com.giamping.gpvpn": {
@@ -492,8 +492,8 @@
   },
 
   "com.nexech.superapp": {
-    "version_code": 316,
-    "version_name": "1.24.0"
+    "version_code": 331,
+    "version_name": "1.27.0"
   },
 
   "com.stcodesapp.text2speech": {
@@ -588,8 +588,8 @@
   },
 
   "com.codedac.volumebooster": {
-    "version_code": 43,
-    "version_name": "1.3.7"
+    "version_code": 44,
+    "version_name": "1.3.8"
   },
 
   "app.notedraft.noteall": {
@@ -648,8 +648,8 @@
   },
 
   "com.remixstudios.webbiebase": {
-    "version_code": 176,
-    "version_name": "1.4.36"
+    "version_code": 177,
+    "version_name": "1.4.37"
   },
 
   "com.apps.ai.video.luts.kinocamera": {
@@ -868,8 +868,8 @@
   },
 
   "net.biyee.onvifer": {
-    "version_code": 2251,
-    "version_name": "22.51"
+    "version_code": 2253,
+    "version_name": "22.53"
   },
 
   "com.files.files": {
@@ -918,8 +918,8 @@
   },
 
   "com.droidnova.notificationhistory": {
-    "version_code": 36,
-    "version_name": "1.36"
+    "version_code": 37,
+    "version_name": "1.37"
   },
 
   "com.droidnova.clipboardhistory": {
@@ -1103,8 +1103,8 @@
   },
 
   "com.elm.scan.obd.arny": {
-    "version_code": 170,
-    "version_name": "0.170"
+    "version_code": 171,
+    "version_name": "0.171"
   },
 
   "com.piratecats.cattorrent": {
@@ -1203,7 +1203,12 @@
   },
 
   "br.com.mundovalor.musica": {
-    "version_code": 33,
-    "version_name": "1.0.32"
+    "version_code": 34,
+    "version_name": "1.0.33"
+  },
+
+  "com.lufesu.app.notification_organizer": {
+    "version_code": 108030,
+    "version_name": "1.8.3"
   }
 }
