@@ -165,7 +165,7 @@
 
   "app.namso_gen.spacehowen": {
     "version_code": 2147483647,
-    "version_name": "11.28"
+    "version_name": "11.29"
   },
 
   "com.salt.music": {
@@ -553,7 +553,7 @@
   },
 
   "com.lga775drm.app": {
-    "version_code": 443,
+    "version_code": 446,
     "version_name": "2.2"
   },
 
@@ -583,23 +583,23 @@
   },
 
   "com.codedac.clipboard": {
-    "version_code": 185,
-    "version_name": "10.23.0"
+    "version_code": 187,
+    "version_name": "10.24.1"
   },
 
   "com.codedac.volumebooster": {
-    "version_code": 44,
-    "version_name": "1.3.8"
+    "version_code": 46,
+    "version_name": "1.4.1"
   },
 
   "app.notedraft.noteall": {
-    "version_code": 26,
-    "version_name": "1.5.3"
+    "version_code": 29,
+    "version_name": "1.5.5"
   },
 
   "com.bottomnotifications.app": {
-    "version_code": 55,
-    "version_name": "3.2"
+    "version_code": 56,
+    "version_name": "3.3"
   },
 
   "com.edgevpn.secure.proxy.unblock": {
@@ -618,8 +618,8 @@
   },
 
   "com.tafayor.baxa": {
-    "version_code": 100,
-    "version_name": "1.4.0"
+    "version_code": 110,
+    "version_name": "1.5.0"
   },
 
   "com.frack.spotiq": {
@@ -723,8 +723,8 @@
   },
 
   "pamiesolutions.blacklistcall": {
-    "version_code": 283,
-    "version_name": "19.13.9"
+    "version_code": 284,
+    "version_name": "19.14.0"
   },
 
   "drawing.trace.sketch.draw.anything": {
@@ -748,8 +748,8 @@
   },
 
   "com.netblade.tools": {
-    "version_code": 116,
-    "version_name": "1.9.9"
+    "version_code": 118,
+    "version_name": "1.10.1"
   },
 
   "webtools.ddm.com.webtools": {
@@ -818,8 +818,8 @@
   },
 
   "app.pasteboard": {
-    "version_code": 28,
-    "version_name": "1.5.0"
+    "version_code": 29,
+    "version_name": "1.6.0"
   },
 
   "com.aiphotovideogallery.privatephotogallery": {
@@ -928,8 +928,8 @@
   },
 
   "do.multiple.cloner": {
-    "version_code": 46300,
-    "version_name": "4.63.00.1116"
+    "version_code": 46800,
+    "version_name": "4.68.00.1130"
   },
 
   "app.remote.adb": {
@@ -983,8 +983,8 @@
   },
 
   "mochat.multiple.parallel.whatsclone": {
-    "version_code": 5312,
-    "version_name": "5.3.12.1110"
+    "version_code": 5381,
+    "version_name": "5.3.81.1202"
   },
 
   "com.poseful.app": {
@@ -1013,8 +1013,8 @@
   },
 
   "com.arslan.flowactions": {
-    "version_code": 12,
-    "version_name": "3.4"
+    "version_code": 13,
+    "version_name": "3.5"
   },
 
   "com.basitce.htmltoapk": {
@@ -1053,8 +1053,8 @@
   },
 
   "com.sunfire.audio.editor": {
-    "version_code": 146,
-    "version_name": "1.4.6"
+    "version_code": 147,
+    "version_name": "1.4.7"
   },
 
   "com.inunxlabs.easydns": {
@@ -1073,8 +1073,8 @@
   },
 
   "com.quickcursor": {
-    "version_code": 272,
-    "version_name": "3.4.2"
+    "version_code": 275,
+    "version_name": "3.4.3"
   },
 
   "com.amnis": {
@@ -1138,8 +1138,8 @@
   },
 
   "compass.flashlight.speedometer": {
-    "version_code": 57,
-    "version_name": "5.8"
+    "version_code": 58,
+    "version_name": "5.9"
   },
 
   "com.risingdev.ultrawide.camera05x": {
@@ -1225,5 +1225,20 @@
   "app.contentcam.android": {
     "version_code": 24,
     "version_name": "2.8.1"
+  },
+
+  "core.writer": {
+    "version_code": 7680,
+    "version_name": "1.110.5"
+  },
+
+  "com.starstudio.android.mobilesecurity.antivirus": {
+    "version_code": 101,
+    "version_name": "101"
+  },
+
+  "com.mx.apps.iconchanger.customizeicon": {
+    "version_code": 48,
+    "version_name": "1.4.5"
   }
 }
