@@ -169,8 +169,8 @@
   },
 
   "com.salt.music": {
-    "version_code": 2026110201,
-    "version_name": "12.6.0-play"
+    "version_code": 2026120301,
+    "version_name": "12.8.0-play"
   },
 
   "jp.ne.hardyinfinity.bluelightfilter.free": {
@@ -351,8 +351,8 @@
   },
 
   "com.luckydeveloper.apkshare": {
-    "version_code": 169,
-    "version_name": "5.16.24"
+    "version_code": 171,
+    "version_name": "5.16.26"
   },
 
   "com.codex.torrentx": {
@@ -406,8 +406,8 @@
   },
 
   "com.prismtree.sponge": {
-    "version_code": 56,
-    "version_name": "2.9.0"
+    "version_code": 58,
+    "version_name": "3.0.0"
   },
 
   "com.multiapp.morespace.app": {
@@ -643,8 +643,8 @@
   },
 
   "com.kutblog.arabicbanglaquran": {
-    "version_code": 1118,
-    "version_name": "11.1.8"
+    "version_code": 1121,
+    "version_name": "11.2.1"
   },
 
   "com.remixstudios.webbiebase": {
@@ -798,7 +798,7 @@
   },
 
   "com.tqz.appinf": {
-    "version_code": 11505,
+    "version_code": 11507,
     "version_name": "1.1.5"
   },
 
@@ -853,8 +853,8 @@
   },
 
   "com.voicenotebook.voicenotebook": {
-    "version_code": 445,
-    "version_name": "3.2.3"
+    "version_code": 447,
+    "version_name": "3.2.5"
   },
 
   "com.fairsofttech.typingspeedtestapp": {
@@ -868,8 +868,8 @@
   },
 
   "net.biyee.onvifer": {
-    "version_code": 2255,
-    "version_name": "22.55"
+    "version_code": 2257,
+    "version_name": "22.57"
   },
 
   "com.files.files": {
@@ -1103,8 +1103,8 @@
   },
 
   "com.elm.scan.obd.arny": {
-    "version_code": 171,
-    "version_name": "0.171"
+    "version_code": 173,
+    "version_name": "0.173"
   },
 
   "com.piratecats.cattorrent": {
@@ -1128,8 +1128,8 @@
   },
 
   "com.multispace.appcloner": {
-    "version_code": 39,
-    "version_name": "1.0.33"
+    "version_code": 44,
+    "version_name": "1.0.38"
   },
 
   "com.pstore.savelocations": {
@@ -1218,13 +1218,13 @@
   },
 
   "com.apkcombo.installer": {
-    "version_code": 6,
-    "version_name": "1.0.5-web"
+    "version_code": 7,
+    "version_name": "1.0.6-web"
   },
 
   "app.contentcam.android": {
-    "version_code": 24,
-    "version_name": "2.8.1"
+    "version_code": 25,
+    "version_name": "2.9.0"
   },
 
   "core.writer": {
@@ -1240,5 +1240,20 @@
   "com.mx.apps.iconchanger.customizeicon": {
     "version_code": 48,
     "version_name": "1.4.5"
+  },
+
+  "com.planner.journal": {
+    "version_code": 114,
+    "version_name": "114.0"
+  },
+
+  "com.inscode.autoclicker": {
+    "version_code": 703,
+    "version_name": "7.1.7"
+  },
+
+  "com.html.htmlviewer": {
+    "version_code": 97,
+    "version_name": "9.7"
   }
 }
