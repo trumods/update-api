@@ -80,8 +80,8 @@
   },
 
   "studio.muggle.chatboost": {
-    "version_code": 300500254,
-    "version_name": "3.44.0"
+    "version_code": 300500256,
+    "version_name": "3.46.0"
   },
 
   "com.pengyou.videodownloader": {
@@ -165,7 +165,7 @@
 
   "app.namso_gen.spacehowen": {
     "version_code": 2147483647,
-    "version_name": "11.29"
+    "version_name": "11.30"
   },
 
   "com.salt.music": {
@@ -371,8 +371,8 @@
   },
 
   "com.giamping.gpvpn": {
-    "version_code": 20261131,
-    "version_name": "20261131"
+    "version_code": 20262028,
+    "version_name": "20262028"
   },
 
   "com.zerone.hidesktop": {
@@ -381,8 +381,8 @@
   },
 
   "com.giamping.sevpn": {
-    "version_code": 20261131,
-    "version_name": "20261131"
+    "version_code": 20262028,
+    "version_name": "20262028"
   },
 
   "com.biomes.vanced": {
@@ -421,8 +421,8 @@
   },
 
   "net.podslink": {
-    "version_code": 101,
-    "version_name": "1.5.1"
+    "version_code": 102,
+    "version_name": "1.5.2"
   },
 
   "kika.emoji.keyboard.teclados.clavier": {
@@ -603,8 +603,8 @@
   },
 
   "com.edgevpn.secure.proxy.unblock": {
-    "version_code": 84,
-    "version_name": "1.8.3"
+    "version_code": 86,
+    "version_name": "1.8.5"
   },
 
   "com.ideastocode.nonet": {
@@ -618,8 +618,8 @@
   },
 
   "com.tafayor.baxa": {
-    "version_code": 110,
-    "version_name": "1.5.0"
+    "version_code": 111,
+    "version_name": "1.5.1"
   },
 
   "com.frack.spotiq": {
@@ -698,8 +698,8 @@
   },
 
   "ax.filemanager.android.files.fileexplorer.folder": {
-    "version_code": 260906322,
-    "version_name": "2026.11.28"
+    "version_code": 260906324,
+    "version_name": "2026.12.7"
   },
 
   "com.appplanex.qrcodegeneratorscanner": {
@@ -723,8 +723,8 @@
   },
 
   "pamiesolutions.blacklistcall": {
-    "version_code": 284,
-    "version_name": "19.14.0"
+    "version_code": 285,
+    "version_name": "19.14.1"
   },
 
   "drawing.trace.sketch.draw.anything": {
@@ -748,8 +748,8 @@
   },
 
   "com.netblade.tools": {
-    "version_code": 118,
-    "version_name": "1.10.1"
+    "version_code": 119,
+    "version_name": "1.10.2"
   },
 
   "webtools.ddm.com.webtools": {
@@ -863,8 +863,8 @@
   },
 
   "com.soundwave": {
-    "version_code": 340010301,
-    "version_name": "12.29.0"
+    "version_code": 340010308,
+    "version_name": "12.31.0"
   },
 
   "net.biyee.onvifer": {
@@ -873,8 +873,8 @@
   },
 
   "com.files.files": {
-    "version_code": 228,
-    "version_name": "5.7"
+    "version_code": 230,
+    "version_name": "5.10"
   },
 
   "com.lockscreen.ilock.os": {
@@ -903,8 +903,8 @@
   },
 
   "com.aospstudio.care": {
-    "version_code": 340010301,
-    "version_name": "12.29.0"
+    "version_code": 340010308,
+    "version_name": "12.31.0"
   },
 
   "com.ksxkq.autoclick": {
@@ -968,8 +968,8 @@
   },
 
   "com.xapkinstaller.imod": {
-    "version_code": 13,
-    "version_name": "2.3"
+    "version_code": 14,
+    "version_name": "2.4"
   },
 
   "net.kreosoft.android.mynotes": {
@@ -1238,8 +1238,8 @@
   },
 
   "com.mx.apps.iconchanger.customizeicon": {
-    "version_code": 48,
-    "version_name": "1.4.5"
+    "version_code": 50,
+    "version_name": "1.4.7"
   },
 
   "com.planner.journal": {
@@ -1265,5 +1265,15 @@
   "app.pwhs.universalinstaller": {
     "version_code": 51,
     "version_name": "2.1.0"
+  },
+
+  "com.frack.soundenhancer": {
+    "version_code": 155,
+    "version_name": "18.2.0"
+  },
+
+  "com.rayo.routerecorder": {
+    "version_code": 72,
+    "version_name": "6.3"
   }
 }
