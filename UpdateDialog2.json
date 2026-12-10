@@ -224,8 +224,8 @@
   },
 
   "s.sdownload.adblockerultimatebrowser": {
-    "version_code": 20015,
-    "version_name": "2.0.15"
+    "version_code": 20018,
+    "version_name": "2.0.18"
   },
 
   "hibernate.v2.testyourandroid": {
@@ -578,13 +578,13 @@
   },
 
   "com.iptools.networkmanager.pk": {
-    "version_code": 60,
-    "version_name": "2.0.6"
+    "version_code": 61,
+    "version_name": "2.0.7"
   },
 
   "com.codedac.clipboard": {
-    "version_code": 187,
-    "version_name": "10.24.1"
+    "version_code": 188,
+    "version_name": "10.24.2"
   },
 
   "com.codedac.volumebooster": {
@@ -598,7 +598,7 @@
   },
 
   "com.bottomnotifications.app": {
-    "version_code": 57,
+    "version_code": 58,
     "version_name": "3.3"
   },
 
@@ -748,8 +748,8 @@
   },
 
   "com.netblade.tools": {
-    "version_code": 119,
-    "version_name": "1.10.2"
+    "version_code": 122,
+    "version_name": "1.12.0"
   },
 
   "webtools.ddm.com.webtools": {
@@ -798,7 +798,7 @@
   },
 
   "com.tqz.appinf": {
-    "version_code": 11508,
+    "version_code": 11509,
     "version_name": "1.1.5"
   },
 
@@ -918,13 +918,13 @@
   },
 
   "com.droidnova.notificationhistory": {
-    "version_code": 37,
-    "version_name": "1.37"
+    "version_code": 39,
+    "version_name": "1.39"
   },
 
   "com.droidnova.clipboardhistory": {
-    "version_code": 64,
-    "version_name": "1.64"
+    "version_code": 66,
+    "version_name": "1.66"
   },
 
   "do.multiple.cloner": {
@@ -1068,7 +1068,7 @@
   },
 
   "com.polyhistor.shadetype": {
-    "version_code": 61,
+    "version_code": 62,
     "version_name": "1.0.7"
   },
 
@@ -1083,7 +1083,7 @@
   },
 
   "com.polyhistor.aura": {
-    "version_code": 52,
+    "version_code": 53,
     "version_name": "1.0.8"
   },
 
@@ -1128,8 +1128,8 @@
   },
 
   "com.multispace.appcloner": {
-    "version_code": 44,
-    "version_name": "1.0.38"
+    "version_code": 46,
+    "version_name": "1.0.40"
   },
 
   "com.pstore.savelocations": {
@@ -1163,8 +1163,8 @@
   },
 
   "com.shan.ipcamera": {
-    "version_code": 48,
-    "version_name": "1.4.7"
+    "version_code": 49,
+    "version_name": "1.4.8"
   },
 
   "com.kapron.ap.aicamview.tv": {
@@ -1228,8 +1228,8 @@
   },
 
   "core.writer": {
-    "version_code": 7680,
-    "version_name": "1.110.5"
+    "version_code": 7716,
+    "version_name": "1.110.6"
   },
 
   "com.starstudio.android.mobilesecurity.antivirus": {
@@ -1273,7 +1273,7 @@
   },
 
   "com.rayo.routerecorder": {
-    "version_code": 72,
-    "version_name": "6.3"
+    "version_code": 73,
+    "version_name": "6.4"
   }
 }
