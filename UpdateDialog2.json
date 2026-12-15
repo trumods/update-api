@@ -229,8 +229,8 @@
   },
 
   "hibernate.v2.testyourandroid": {
-    "version_code": 3000032,
-    "version_name": "Pineapple Bun 13.2.2"
+    "version_code": 3000081,
+    "version_name": "Pineapple Bun 13.2.5"
   },
 
   "ai.metaverselabs.grammargpt": {
@@ -457,8 +457,8 @@
   },
 
   "audioeditor.musiceditor.soundeditor.songeditor": {
-    "version_code": 10208,
-    "version_name": "2.01.66.1119"
+    "version_code": 10209,
+    "version_name": "2.01.67.1126"
   },
 
   "org.picquantmedia.grafika": {
@@ -467,8 +467,8 @@
   },
 
   "com.goprachilabs.smarttools": {
-    "version_code": 14,
-    "version_name": "2.2"
+    "version_code": 15,
+    "version_name": "2.3"
   },
 
   "com.urbanvpn.android": {
@@ -683,13 +683,13 @@
   },
 
   "com.appums.music_pitcher": {
-    "version_code": 4221,
-    "version_name": "42.21"
+    "version_code": 4222,
+    "version_name": "42.22"
   },
 
   "com.appums.music_pitcher_radio": {
-    "version_code": 163,
-    "version_name": "1.63"
+    "version_code": 164,
+    "version_name": "1.64"
   },
 
   "com.ilixa.chroma": {
@@ -723,8 +723,8 @@
   },
 
   "pamiesolutions.blacklistcall": {
-    "version_code": 288,
-    "version_name": "19.14.4"
+    "version_code": 289,
+    "version_name": "19.14.5"
   },
 
   "drawing.trace.sketch.draw.anything": {
@@ -863,8 +863,8 @@
   },
 
   "com.soundwave": {
-    "version_code": 340010308,
-    "version_name": "12.31.0"
+    "version_code": 340010311,
+    "version_name": "12.32.0"
   },
 
   "net.biyee.onvifer": {
@@ -903,8 +903,8 @@
   },
 
   "com.aospstudio.care": {
-    "version_code": 340010308,
-    "version_name": "12.31.0"
+    "version_code": 340010311,
+    "version_name": "12.32.0"
   },
 
   "com.ksxkq.autoclick": {
@@ -1068,7 +1068,7 @@
   },
 
   "com.polyhistor.shadetype": {
-    "version_code": 62,
+    "version_code": 63,
     "version_name": "1.0.7"
   },
 
@@ -1128,8 +1128,8 @@
   },
 
   "com.multispace.appcloner": {
-    "version_code": 47,
-    "version_name": "1.0.41"
+    "version_code": 48,
+    "version_name": "1.0.42"
   },
 
   "com.pstore.savelocations": {
@@ -1293,8 +1293,8 @@
   },
 
   "au.com.grapheme.smoovie": {
-    "version_code": 30,
-    "version_name": "2.3.3+2026-12-09"
+    "version_code": 31,
+    "version_name": "2.3.4+2026-12-12"
   },
 
   "com.gizantech.blu_walkie_talkie": {
@@ -1305,5 +1305,15 @@
   "biz.cloudex.android.equalizerpro": {
     "version_code": 23,
     "version_name": "2.2.0"
+  },
+
+  "com.daemon.ebookconverter": {
+    "version_code": 173,
+    "version_name": "1.17.3"
+  },
+
+  "io.redbyt.octave": {
+    "version_code": 74,
+    "version_name": "2026.12.5"
   }
 }
