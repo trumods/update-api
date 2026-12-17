@@ -316,8 +316,8 @@
   },
 
   "com.dong.multirun": {
-    "version_code": 61,
-    "version_name": "1.0.61.20"
+    "version_code": 62,
+    "version_name": "1.0.62.20"
   },
 
   "com.mtmtunnel.lite": {
@@ -583,8 +583,8 @@
   },
 
   "com.codedac.clipboard": {
-    "version_code": 188,
-    "version_name": "10.24.2"
+    "version_code": 189,
+    "version_name": "10.24.3"
   },
 
   "com.codedac.volumebooster": {
@@ -613,8 +613,8 @@
   },
 
   "com.playit.videoplayer": {
-    "version_code": 20753016,
-    "version_name": "2.7.53.16"
+    "version_code": 20757008,
+    "version_name": "2.7.57.8"
   },
 
   "com.tafayor.baxa": {
@@ -708,8 +708,8 @@
   },
 
   "com.learnlanguage.tenminuteenglish.speakanewlanguage": {
-    "version_code": 41,
-    "version_name": "1.4.0"
+    "version_code": 42,
+    "version_name": "1.4.1"
   },
 
   "website.techalbania.generaldns": {
@@ -743,8 +743,8 @@
   },
 
   "com.rocks.music.videoplayer": {
-    "version_code": 1214,
-    "version_name": "v12.1.480"
+    "version_code": 1220,
+    "version_name": "v12.1.486"
   },
 
   "com.netblade.tools": {
@@ -1048,8 +1048,8 @@
   },
 
   "com.appsinception.networkinfo": {
-    "version_code": 61,
-    "version_name": "2.1.4"
+    "version_code": 63,
+    "version_name": "2.2.2"
   },
 
   "com.sunfire.audio.editor": {
@@ -1103,8 +1103,8 @@
   },
 
   "com.elm.scan.obd.arny": {
-    "version_code": 177,
-    "version_name": "0.177"
+    "version_code": 178,
+    "version_name": "0.178"
   },
 
   "com.piratecats.cattorrent": {
@@ -1128,8 +1128,8 @@
   },
 
   "com.multispace.appcloner": {
-    "version_code": 48,
-    "version_name": "1.0.42"
+    "version_code": 53,
+    "version_name": "1.0.46"
   },
 
   "com.pstore.savelocations": {
@@ -1315,5 +1315,10 @@
   "io.redbyt.octave": {
     "version_code": 74,
     "version_name": "2026.12.5"
+  },
+
+  "com.utils.imageutils": {
+    "version_code": 10,
+    "version_name": "1.8.1"
   }
 }
