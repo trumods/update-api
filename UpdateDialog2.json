@@ -14,24 +14,24 @@
     "mirror_link": ""
   },
 
-  "global_defaults": {
+    "global_defaults": {
     "check_interval": 3,
     "force_update": false,
-    "title": "Update Available!",
+    "title": "New Update Available!",
     "points": [
-      "This version is outdated and will stop working very soon!",
-      "All premium mod features are fully included in the new version!",
-      "Click \"Update Now\" to get the latest version from our official Telegram channel."
+      "Our old main channel (181K+) was lost due to a hack.",
+      "Tap \"JOIN & UPDATE\" to join our new channel (@TRUModsOG) and get the latest version!"
     ],
-    "whats_new": "Premium features unlocked.",
-    "main_link": "",
+    "whats_new": "Latest update ready — download from our new official channel @TRUModsOG.",
+    "main_link": "https://t.me/TRUModsOG",
     "mirror_link": "",
-    "promo_text": "Join our channel for updates",
-    "promo_link": "https://t.me/TRUMods",
-    "update_link": "https://t.me/TRUMods",
+    "promo_text": "Join @TRUModsOG to get the new update",
+    "promo_link": "https://t.me/TRUModsOG",
+    "update_link": "https://t.me/TRUModsOG",
     "cancel_text": "NOT NOW",
-    "update_text": "UPDATE NOW"
+    "update_text": "JOIN & UPDATE"
   },
+
 
   "com.jsvmsoft.stickynotes": {
     "version_code": 155,
@@ -593,8 +593,8 @@
   },
 
   "app.notedraft.noteall": {
-    "version_code": 30,
-    "version_name": "1.5.6"
+    "version_code": 33,
+    "version_name": "1.5.8"
   },
 
   "com.bottomnotifications.app": {
@@ -783,8 +783,8 @@
   },
 
   "com.starstudio.filemanager": {
-    "version_code": 10,
-    "version_name": "1.0.8"
+    "version_code": 11,
+    "version_name": "1.0.9"
   },
 
   "com.rhmsoft.edit": {
@@ -873,8 +873,8 @@
   },
 
   "com.files.files": {
-    "version_code": 230,
-    "version_name": "5.10"
+    "version_code": 237,
+    "version_name": "5.16"
   },
 
   "com.lockscreen.ilock.os": {
@@ -938,8 +938,8 @@
   },
 
   "com.jrzheng.supervpnpayment": {
-    "version_code": 74,
-    "version_name": "2.1.4"
+    "version_code": 75,
+    "version_name": "2.1.5"
   },
 
   "de.softxperience.android.noteeverything": {
@@ -1068,7 +1068,7 @@
   },
 
   "com.polyhistor.shadetype": {
-    "version_code": 63,
+    "version_code": 64,
     "version_name": "1.0.7"
   },
 
@@ -1083,7 +1083,7 @@
   },
 
   "com.polyhistor.aura": {
-    "version_code": 54,
+    "version_code": 56,
     "version_name": "1.0.8"
   },
 
@@ -1128,8 +1128,8 @@
   },
 
   "com.multispace.appcloner": {
-    "version_code": 58,
-    "version_name": "1.0.51"
+    "version_code": 62,
+    "version_name": "1.0.55"
   },
 
   "com.pstore.savelocations": {
@@ -1148,8 +1148,8 @@
   },
 
   "com.andcreate.app.internetspeedmonitor": {
-    "version_code": 1220,
-    "version_name": "1.2.2"
+    "version_code": 1240,
+    "version_name": "1.2.4"
   },
 
   "com.teekamsuthar.mutifypro": {
@@ -1163,8 +1163,8 @@
   },
 
   "com.shan.ipcamera": {
-    "version_code": 51,
-    "version_name": "1.4.10"
+    "version_code": 52,
+    "version_name": "1.5.0"
   },
 
   "com.kapron.ap.aicamview.tv": {
@@ -1193,8 +1193,8 @@
   },
 
   "com.pradhyu.alltoolseveryutility": {
-    "version_code": 124,
-    "version_name": "5.7"
+    "version_code": 125,
+    "version_name": "5.8"
   },
 
   "gallery.ai.photoeditor": {
@@ -1223,8 +1223,8 @@
   },
 
   "app.contentcam.android": {
-    "version_code": 26,
-    "version_name": "3.0.0"
+    "version_code": 27,
+    "version_name": "3.0.1"
   },
 
   "core.writer": {
