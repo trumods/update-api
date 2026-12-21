@@ -14,7 +14,7 @@
     "mirror_link": ""
   },
 
-    "global_defaults": {
+  "global_defaults": {
     "check_interval": 3,
     "force_update": false,
     "title": "New Update Available!",
@@ -31,7 +31,6 @@
     "cancel_text": "NOT NOW",
     "update_text": "JOIN & UPDATE"
   },
-
 
   "com.jsvmsoft.stickynotes": {
     "version_code": 155,
@@ -122,8 +121,8 @@
   },
 
   "com.offshore.picasso": {
-    "version_code": 60,
-    "version_name": "10.14.5"
+    "version_code": 62,
+    "version_name": "15.0.0"
   },
 
   "com.atolphadev.quikshort": {
@@ -239,8 +238,8 @@
   },
 
   "com.shicichaxun.video": {
-    "version_code": 57,
-    "version_name": "1.3.34"
+    "version_code": 59,
+    "version_name": "1.3.36"
   },
 
   "com.tester.wpswpatester": {
@@ -356,8 +355,8 @@
   },
 
   "com.codex.torrentx": {
-    "version_code": 61,
-    "version_name": "1.3.1"
+    "version_code": 66,
+    "version_name": "1.3.6"
   },
 
   "com.zerone.mood": {
@@ -563,8 +562,8 @@
   },
 
   "com.iexamcenter.calendarweather": {
-    "version_code": 754,
-    "version_name": "6.0.5"
+    "version_code": 763,
+    "version_name": "6.0.6"
   },
 
   "com.gilby.fileexplorer": {
@@ -603,8 +602,8 @@
   },
 
   "com.edgevpn.secure.proxy.unblock": {
-    "version_code": 86,
-    "version_name": "1.8.5"
+    "version_code": 89,
+    "version_name": "1.8.8"
   },
 
   "com.ideastocode.nonet": {
@@ -698,8 +697,8 @@
   },
 
   "ax.filemanager.android.files.fileexplorer.folder": {
-    "version_code": 260906328,
-    "version_name": "2026.12.15"
+    "version_code": 260906329,
+    "version_name": "2026.12.18"
   },
 
   "com.appplanex.qrcodegeneratorscanner": {
@@ -723,8 +722,8 @@
   },
 
   "pamiesolutions.blacklistcall": {
-    "version_code": 289,
-    "version_name": "19.14.5"
+    "version_code": 291,
+    "version_name": "19.14.7"
   },
 
   "drawing.trace.sketch.draw.anything": {
@@ -753,8 +752,8 @@
   },
 
   "webtools.ddm.com.webtools": {
-    "version_code": 410,
-    "version_name": "4.1"
+    "version_code": 414,
+    "version_name": "4.1.4"
   },
 
   "com.yugongkeji.podstool": {
@@ -1013,8 +1012,8 @@
   },
 
   "com.arslan.flowactions": {
-    "version_code": 14,
-    "version_name": "3.6"
+    "version_code": 15,
+    "version_name": "3.7"
   },
 
   "com.basitce.htmltoapk": {
@@ -1028,8 +1027,8 @@
   },
 
   "com.doracone.stagvpn": {
-    "version_code": 83,
-    "version_name": "19.0.2"
+    "version_code": 84,
+    "version_name": "19.0.3"
   },
 
   "com.challangephaseone.picture.paste": {
@@ -1088,8 +1087,8 @@
   },
 
   "com.zerch.widget": {
-    "version_code": 187,
-    "version_name": "2.3.6"
+    "version_code": 188,
+    "version_name": "2.3.7"
   },
 
   "com.quiz.creator.question.testmaker": {
@@ -1098,8 +1097,8 @@
   },
 
   "appnovatica.stbp": {
-    "version_code": 26111201,
-    "version_name": "1.7.6.1"
+    "version_code": 26121911,
+    "version_name": "1.7.7.1"
   },
 
   "com.elm.scan.obd.arny": {
@@ -1320,5 +1319,10 @@
   "com.utils.imageutils": {
     "version_code": 10,
     "version_name": "1.8.1"
+  },
+
+  "com.ilyas.ilyasapps.devtoolkit": {
+    "version_code": 19,
+    "version_name": "1.0.7"
   }
 }
