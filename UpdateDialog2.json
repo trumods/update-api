@@ -79,8 +79,8 @@
   },
 
   "studio.muggle.chatboost": {
-    "version_code": 300500256,
-    "version_name": "3.46.0"
+    "version_code": 300500260,
+    "version_name": "3.49.0"
   },
 
   "com.pengyou.videodownloader": {
@@ -340,8 +340,8 @@
   },
 
   "by.green.tuber": {
-    "version_code": 153,
-    "version_name": "0.2.0.4"
+    "version_code": 155,
+    "version_name": "0.2.0.6"
   },
 
   "com.jannatott.app": {
@@ -405,8 +405,8 @@
   },
 
   "com.prismtree.sponge": {
-    "version_code": 59,
-    "version_name": "3.0.1"
+    "version_code": 60,
+    "version_name": "3.0.2"
   },
 
   "com.multiapp.morespace.app": {
@@ -446,8 +446,8 @@
   },
 
   "com.pengyou.cloneapp": {
-    "version_code": 847,
-    "version_name": "4.2.6"
+    "version_code": 866,
+    "version_name": "4.2.7"
   },
 
   "com.AFG.internetspeedmeter": {
@@ -587,8 +587,8 @@
   },
 
   "com.codedac.volumebooster": {
-    "version_code": 48,
-    "version_name": "1.4.3"
+    "version_code": 49,
+    "version_name": "1.4.4"
   },
 
   "app.notedraft.noteall": {
@@ -872,13 +872,13 @@
   },
 
   "com.files.files": {
-    "version_code": 237,
-    "version_name": "5.16"
+    "version_code": 520,
+    "version_name": "5.20"
   },
 
   "com.lockscreen.ilock.os": {
-    "version_code": 20,
-    "version_name": "2.8"
+    "version_code": 21,
+    "version_name": "2.9"
   },
 
   "com.mayoh.contact.icontact": {
@@ -1082,8 +1082,8 @@
   },
 
   "com.polyhistor.aura": {
-    "version_code": 58,
-    "version_name": "1.0.8"
+    "version_code": 60,
+    "version_name": "1.0.9"
   },
 
   "com.zerch.widget": {
@@ -1262,8 +1262,8 @@
   },
 
   "app.pwhs.universalinstaller": {
-    "version_code": 51,
-    "version_name": "2.1.0"
+    "version_code": 57,
+    "version_name": "2.2.5"
   },
 
   "com.frack.soundenhancer": {
@@ -1302,8 +1302,8 @@
   },
 
   "biz.cloudex.android.equalizerpro": {
-    "version_code": 24,
-    "version_name": "2.3.0"
+    "version_code": 25,
+    "version_name": "2.3.1"
   },
 
   "com.daemon.ebookconverter": {
