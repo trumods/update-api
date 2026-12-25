@@ -385,8 +385,8 @@
   },
 
   "com.biomes.vanced": {
-    "version_code": 90780110,
-    "version_name": "5.7.80.110"
+    "version_code": 90780115,
+    "version_name": "5.7.80.115"
   },
 
   "open.chat.gpt.aichat.bot.free.app": {
@@ -511,8 +511,8 @@
   },
 
   "com.project100pi.videoplayer.video.player": {
-    "version_code": 24100,
-    "version_name": "2.4.1.0_release_1"
+    "version_code": 24301,
+    "version_name": "2.4.3.0_release_1"
   },
 
   "com.fly.web.smart.browser": {
@@ -562,8 +562,8 @@
   },
 
   "com.iexamcenter.calendarweather": {
-    "version_code": 768,
-    "version_name": "7.0.2"
+    "version_code": 774,
+    "version_name": "7.0.3"
   },
 
   "com.gilby.fileexplorer": {
@@ -582,8 +582,8 @@
   },
 
   "com.codedac.clipboard": {
-    "version_code": 189,
-    "version_name": "10.24.3"
+    "version_code": 190,
+    "version_name": "10.24.4"
   },
 
   "com.codedac.volumebooster": {
@@ -867,8 +867,8 @@
   },
 
   "net.biyee.onvifer": {
-    "version_code": 2259,
-    "version_name": "22.59"
+    "version_code": 2263,
+    "version_name": "22.63"
   },
 
   "com.files.files": {
@@ -877,8 +877,8 @@
   },
 
   "com.lockscreen.ilock.os": {
-    "version_code": 21,
-    "version_name": "2.9"
+    "version_code": 22,
+    "version_name": "2.9.1"
   },
 
   "com.mayoh.contact.icontact": {
@@ -927,8 +927,8 @@
   },
 
   "do.multiple.cloner": {
-    "version_code": 46800,
-    "version_name": "4.68.00.1130"
+    "version_code": 47000,
+    "version_name": "4.70.00.1221"
   },
 
   "app.remote.adb": {
@@ -1027,8 +1027,8 @@
   },
 
   "com.doracone.stagvpn": {
-    "version_code": 87,
-    "version_name": "19.0.5"
+    "version_code": 88,
+    "version_name": "19.0.6"
   },
 
   "com.challangephaseone.picture.paste": {
@@ -1112,8 +1112,8 @@
   },
 
   "com.just4funtools.megazoomcamera.xzoom": {
-    "version_code": 31,
-    "version_name": "2.0"
+    "version_code": 32,
+    "version_name": "2.1"
   },
 
   "com.kapron.ap.callannounce": {
@@ -1329,5 +1329,10 @@
   "oh.mypackage.hasnoname": {
     "version_code": 89,
     "version_name": "5.1.9"
+  },
+
+  "com.pittvandewitt.wavelet": {
+    "version_code": 261201,
+    "version_name": "26.12"
   }
 }
