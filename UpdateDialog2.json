@@ -228,8 +228,8 @@
   },
 
   "hibernate.v2.testyourandroid": {
-    "version_code": 3000084,
-    "version_name": "Pineapple Bun 13.0.0"
+    "version_code": 3000102,
+    "version_name": "Pineapple Bun 14.0.0"
   },
 
   "ai.metaverselabs.grammargpt": {
@@ -315,8 +315,8 @@
   },
 
   "com.dong.multirun": {
-    "version_code": 62,
-    "version_name": "1.0.62.20"
+    "version_code": 63,
+    "version_name": "1.0.63.20"
   },
 
   "com.mtmtunnel.lite": {
@@ -597,7 +597,7 @@
   },
 
   "com.bottomnotifications.app": {
-    "version_code": 65,
+    "version_code": 66,
     "version_name": "3.4"
   },
 
@@ -797,7 +797,7 @@
   },
 
   "com.tqz.appinf": {
-    "version_code": 11509,
+    "version_code": 11510,
     "version_name": "1.1.5"
   },
 
@@ -862,13 +862,13 @@
   },
 
   "com.soundwave": {
-    "version_code": 340010311,
-    "version_name": "12.32.0"
+    "version_code": 340010313,
+    "version_name": "12.33.0"
   },
 
   "net.biyee.onvifer": {
-    "version_code": 2263,
-    "version_name": "22.63"
+    "version_code": 2265,
+    "version_name": "22.65"
   },
 
   "com.files.files": {
@@ -902,8 +902,8 @@
   },
 
   "com.aospstudio.care": {
-    "version_code": 340010311,
-    "version_name": "12.32.0"
+    "version_code": 340010313,
+    "version_name": "12.33.0"
   },
 
   "com.ksxkq.autoclick": {
@@ -1067,8 +1067,8 @@
   },
 
   "com.polyhistor.shadetype": {
-    "version_code": 64,
-    "version_name": "1.0.7"
+    "version_code": 66,
+    "version_name": "1.0.8"
   },
 
   "com.quickcursor": {
@@ -1207,8 +1207,8 @@
   },
 
   "com.lufesu.app.notification_organizer": {
-    "version_code": 108030,
-    "version_name": "1.8.3"
+    "version_code": 108041,
+    "version_name": "1.8.4.1"
   },
 
   "com.rhmsoft.pulsar": {
@@ -1354,5 +1354,15 @@
   "appmania.launcher.jarvis": {
     "version_code": 105,
     "version_name": "11.9.1"
+  },
+
+  "appmania.launcher.orbitui": {
+    "version_code": 117,
+    "version_name": "12.9.1"
+  },
+
+  "com.fast.vpn.secure.unblock.proxy": {
+    "version_code": 118,
+    "version_name": "2.1.7"
   }
 }
