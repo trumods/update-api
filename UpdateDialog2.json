@@ -208,8 +208,8 @@
   },
 
   "net.west_hino.shortcut_plus": {
-    "version_code": 129,
-    "version_name": "12.9"
+    "version_code": 130,
+    "version_name": "13.0"
   },
 
   "dev.hexasoftware.sshVpnClient": {
@@ -243,8 +243,8 @@
   },
 
   "com.tester.wpswpatester": {
-    "version_code": 1885,
-    "version_name": "rc-5.56150"
+    "version_code": 1889,
+    "version_name": "6.0.1"
   },
 
   "com.ssolstice.browser": {
@@ -340,8 +340,8 @@
   },
 
   "by.green.tuber": {
-    "version_code": 155,
-    "version_name": "0.2.0.6"
+    "version_code": 156,
+    "version_name": "0.2.0.7"
   },
 
   "com.jannatott.app": {
@@ -385,8 +385,8 @@
   },
 
   "com.biomes.vanced": {
-    "version_code": 90780115,
-    "version_name": "5.7.80.115"
+    "version_code": 90780121,
+    "version_name": "5.7.80.121"
   },
 
   "open.chat.gpt.aichat.bot.free.app": {
@@ -597,7 +597,7 @@
   },
 
   "com.bottomnotifications.app": {
-    "version_code": 66,
+    "version_code": 67,
     "version_name": "3.4"
   },
 
@@ -722,8 +722,8 @@
   },
 
   "pamiesolutions.blacklistcall": {
-    "version_code": 291,
-    "version_name": "19.14.7"
+    "version_code": 292,
+    "version_name": "19.14.8"
   },
 
   "drawing.trace.sketch.draw.anything": {
@@ -922,8 +922,8 @@
   },
 
   "com.droidnova.clipboardhistory": {
-    "version_code": 69,
-    "version_name": "1.69"
+    "version_code": 71,
+    "version_name": "1.71"
   },
 
   "do.multiple.cloner": {
@@ -947,8 +947,8 @@
   },
 
   "com.ongaku": {
-    "version_code": 223,
-    "version_name": "6.24.2-223"
+    "version_code": 225,
+    "version_name": "6.26.0-225"
   },
 
   "net.kreosoft.android.mydiary": {
@@ -1082,7 +1082,7 @@
   },
 
   "com.polyhistor.aura": {
-    "version_code": 62,
+    "version_code": 65,
     "version_name": "1.1.0"
   },
 
@@ -1364,5 +1364,10 @@
   "com.fast.vpn.secure.unblock.proxy": {
     "version_code": 118,
     "version_name": "2.1.7"
+  },
+
+  "com.clicker.smartnfast": {
+    "version_code": 142,
+    "version_name": "3.0.0"
   }
 }
