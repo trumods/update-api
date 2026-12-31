@@ -79,8 +79,8 @@
   },
 
   "studio.muggle.chatboost": {
-    "version_code": 300500260,
-    "version_name": "3.49.0"
+    "version_code": 300500264,
+    "version_name": "3.51.1"
   },
 
   "com.pengyou.videodownloader": {
@@ -137,8 +137,8 @@
   },
 
   "com.appplanex.dnschanger": {
-    "version_code": 64,
-    "version_name": "3.0.0"
+    "version_code": 67,
+    "version_name": "3.0.3"
   },
 
   "com.hexamob.drivers": {
@@ -243,7 +243,7 @@
   },
 
   "com.tester.wpswpatester": {
-    "version_code": 1889,
+    "version_code": 1891,
     "version_name": "6.0.1"
   },
 
@@ -264,8 +264,8 @@
   },
 
   "multi.parallel.dualspace.cloner": {
-    "version_code": 4290,
-    "version_name": "4.2.90.1216"
+    "version_code": 4310,
+    "version_name": "4.3.10.1228"
   },
 
   "com.free.vpn.super.hotspot.open": {
@@ -466,8 +466,8 @@
   },
 
   "com.goprachilabs.smarttools": {
-    "version_code": 15,
-    "version_name": "2.3"
+    "version_code": 17,
+    "version_name": "2.5  "
   },
 
   "com.urbanvpn.android": {
@@ -552,7 +552,7 @@
   },
 
   "com.lga775drm.app": {
-    "version_code": 448,
+    "version_code": 449,
     "version_name": "2.2"
   },
 
@@ -587,8 +587,8 @@
   },
 
   "com.codedac.volumebooster": {
-    "version_code": 49,
-    "version_name": "1.4.4"
+    "version_code": 50,
+    "version_name": "1.4.5"
   },
 
   "app.notedraft.noteall": {
@@ -697,8 +697,8 @@
   },
 
   "ax.filemanager.android.files.fileexplorer.folder": {
-    "version_code": 260906332,
-    "version_name": "2026.12.26"
+    "version_code": 260906333,
+    "version_name": "2026.12.30"
   },
 
   "com.appplanex.qrcodegeneratorscanner": {
@@ -722,8 +722,8 @@
   },
 
   "pamiesolutions.blacklistcall": {
-    "version_code": 292,
-    "version_name": "19.14.8"
+    "version_code": 293,
+    "version_name": "19.14.9"
   },
 
   "drawing.trace.sketch.draw.anything": {
@@ -782,8 +782,8 @@
   },
 
   "com.starstudio.filemanager": {
-    "version_code": 11,
-    "version_name": "1.0.9"
+    "version_code": 12,
+    "version_name": "1.1.0"
   },
 
   "com.rhmsoft.edit": {
@@ -852,8 +852,8 @@
   },
 
   "com.voicenotebook.voicenotebook": {
-    "version_code": 449,
-    "version_name": "3.2.7"
+    "version_code": 451,
+    "version_name": "3.2.9"
   },
 
   "com.fairsofttech.typingspeedtestapp": {
@@ -1127,8 +1127,8 @@
   },
 
   "com.multispace.appcloner": {
-    "version_code": 62,
-    "version_name": "1.0.55"
+    "version_code": 64,
+    "version_name": "1.0.57"
   },
 
   "com.pstore.savelocations": {
@@ -1222,8 +1222,8 @@
   },
 
   "app.contentcam.android": {
-    "version_code": 28,
-    "version_name": "3.0.2"
+    "version_code": 31,
+    "version_name": "3.0.5"
   },
 
   "core.writer": {
@@ -1262,8 +1262,8 @@
   },
 
   "app.pwhs.universalinstaller": {
-    "version_code": 57,
-    "version_name": "2.2.5"
+    "version_code": 61,
+    "version_name": "2.3.3"
   },
 
   "com.frack.soundenhancer": {
@@ -1369,5 +1369,20 @@
   "com.clicker.smartnfast": {
     "version_code": 142,
     "version_name": "3.0.0"
+  },
+
+  "com.genartstudios.wificommander": {
+    "version_code": 7,
+    "version_name": "1.2.2"
+  },
+
+  "com.bhanu.redeemerfree": {
+    "version_code": 49,
+    "version_name": "4.9"
+  },
+
+  "it.ruppu": {
+    "version_code": 1143,
+    "version_name": "beta-1.48539"
   }
 }
