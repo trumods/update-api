@@ -158,13 +158,13 @@
   },
 
   "com.eco.voicerecorder.audiorecorder.recorder": {
-    "version_code": 117,
-    "version_name": "4.7.68"
+    "version_code": 118,
+    "version_name": "4.7.69"
   },
 
   "app.namso_gen.spacehowen": {
     "version_code": 2147483647,
-    "version_name": "11.32"
+    "version_name": "11.33"
   },
 
   "com.salt.music": {
@@ -562,8 +562,8 @@
   },
 
   "com.iexamcenter.calendarweather": {
-    "version_code": 774,
-    "version_name": "7.0.3"
+    "version_code": 781,
+    "version_name": "7.0.5"
   },
 
   "com.gilby.fileexplorer": {
@@ -572,8 +572,8 @@
   },
 
   "com.aplications.main.torobid": {
-    "version_code": 5087,
-    "version_name": "10.0.8.7"
+    "version_code": 5099,
+    "version_name": "10.0.9.9"
   },
 
   "com.iptools.networkmanager.pk": {
@@ -582,8 +582,8 @@
   },
 
   "com.codedac.clipboard": {
-    "version_code": 190,
-    "version_name": "10.24.4"
+    "version_code": 191,
+    "version_name": "10.24.5"
   },
 
   "com.codedac.volumebooster": {
@@ -612,8 +612,8 @@
   },
 
   "com.playit.videoplayer": {
-    "version_code": 20757008,
-    "version_name": "2.7.57.8"
+    "version_code": 20758006,
+    "version_name": "2.7.58.6"
   },
 
   "com.tafayor.baxa": {
@@ -807,8 +807,8 @@
   },
 
   "com.booleanbites.imagitor": {
-    "version_code": 182,
-    "version_name": "1.10.8"
+    "version_code": 183,
+    "version_name": "1.10.9"
   },
 
   "store.watchbase.android": {
@@ -872,8 +872,8 @@
   },
 
   "com.files.files": {
-    "version_code": 531,
-    "version_name": "5.31"
+    "version_code": 539,
+    "version_name": "5.39"
   },
 
   "com.lockscreen.ilock.os": {
@@ -917,8 +917,8 @@
   },
 
   "com.droidnova.notificationhistory": {
-    "version_code": 41,
-    "version_name": "1.41"
+    "version_code": 44,
+    "version_name": "1.44"
   },
 
   "com.droidnova.clipboardhistory": {
@@ -1012,8 +1012,8 @@
   },
 
   "com.arslan.flowactions": {
-    "version_code": 15,
-    "version_name": "3.7"
+    "version_code": 16,
+    "version_name": "3.8"
   },
 
   "com.basitce.htmltoapk": {
@@ -1042,8 +1042,8 @@
   },
 
   "app.jt.passportphotomaker": {
-    "version_code": 56,
-    "version_name": "3.3.5"
+    "version_code": 57,
+    "version_name": "3.3.6"
   },
 
   "com.appsinception.networkinfo": {
@@ -1067,7 +1067,7 @@
   },
 
   "com.polyhistor.shadetype": {
-    "version_code": 66,
+    "version_code": 67,
     "version_name": "1.0.8"
   },
 
@@ -1287,8 +1287,8 @@
   },
 
   "com.light.paidappssales": {
-    "version_code": 56,
-    "version_name": "1.56"
+    "version_code": 57,
+    "version_name": "1.57"
   },
 
   "au.com.grapheme.smoovie": {
@@ -1384,5 +1384,30 @@
   "it.ruppu": {
     "version_code": 1143,
     "version_name": "beta-1.48539"
+  },
+
+  "com.zero.ping.vpn": {
+    "version_code": 62,
+    "version_name": "1.0.62"
+  },
+
+  "app.pwhs.crystalscan": {
+    "version_code": 29,
+    "version_name": "1.10.0"
+  },
+
+  "com.haztech.launcher": {
+    "version_code": 20012003,
+    "version_name": "0.12.3"
+  },
+
+  "io.kreatimont.android.mapora": {
+    "version_code": 7,
+    "version_name": "1.2.0"
+  },
+
+  "com.eco.compress.video.reduce.size": {
+    "version_code": 154,
+    "version_name": "1.5.4"
   }
 }
