@@ -164,7 +164,7 @@
 
   "app.namso_gen.spacehowen": {
     "version_code": 2147483647,
-    "version_name": "11.33"
+    "version_name": "11.34"
   },
 
   "com.salt.music": {
@@ -310,8 +310,8 @@
   },
 
   "com.oh.bro": {
-    "version_code": 265,
-    "version_name": "265"
+    "version_code": 266,
+    "version_name": "266"
   },
 
   "com.dong.multirun": {
@@ -597,7 +597,7 @@
   },
 
   "com.bottomnotifications.app": {
-    "version_code": 67,
+    "version_code": 68,
     "version_name": "3.4"
   },
 
@@ -657,8 +657,8 @@
   },
 
   "com.yousx.thetoolsapp": {
-    "version_code": 47,
-    "version_name": "1.47"
+    "version_code": 48,
+    "version_name": "1.48"
   },
 
   "com.allakore.swapnoroot": {
@@ -677,8 +677,8 @@
   },
 
   "com.nostudio.novolume": {
-    "version_code": 117,
-    "version_name": "5.5"
+    "version_code": 125,
+    "version_name": "5.5.1"
   },
 
   "com.appums.music_pitcher": {
@@ -872,8 +872,8 @@
   },
 
   "com.files.files": {
-    "version_code": 539,
-    "version_name": "5.39"
+    "version_code": 541,
+    "version_name": "5.41"
   },
 
   "com.lockscreen.ilock.os": {
@@ -982,8 +982,8 @@
   },
 
   "mochat.multiple.parallel.whatsclone": {
-    "version_code": 5390,
-    "version_name": "5.3.90.1221"
+    "version_code": 5400,
+    "version_name": "5.4.00.1230"
   },
 
   "com.poseful.app": {
@@ -1127,8 +1127,8 @@
   },
 
   "com.multispace.appcloner": {
-    "version_code": 64,
-    "version_name": "1.0.57"
+    "version_code": 67,
+    "version_name": "1.0.60"
   },
 
   "com.pstore.savelocations": {
@@ -1147,8 +1147,8 @@
   },
 
   "com.andcreate.app.internetspeedmonitor": {
-    "version_code": 1240,
-    "version_name": "1.2.4"
+    "version_code": 1241,
+    "version_name": "1.2.4.1"
   },
 
   "com.teekamsuthar.mutifypro": {
@@ -1272,8 +1272,8 @@
   },
 
   "com.rayo.routerecorder": {
-    "version_code": 74,
-    "version_name": "6.5"
+    "version_code": 76,
+    "version_name": "6.7"
   },
 
   "com.camhart.pornblocker": {
@@ -1292,8 +1292,8 @@
   },
 
   "au.com.grapheme.smoovie": {
-    "version_code": 32,
-    "version_name": "2.3.5+2026-12-15"
+    "version_code": 34,
+    "version_name": "2.4.0+2026-12-26"
   },
 
   "com.gizantech.blu_walkie_talkie": {
@@ -1377,8 +1377,8 @@
   },
 
   "com.bhanu.redeemerfree": {
-    "version_code": 49,
-    "version_name": "4.9"
+    "version_code": 50,
+    "version_name": "5.0"
   },
 
   "it.ruppu": {
@@ -1409,5 +1409,25 @@
   "com.eco.compress.video.reduce.size": {
     "version_code": 154,
     "version_name": "1.5.4"
+  },
+
+  "tz.co.pdf.pdfreader.pdfviewer": {
+    "version_code": 16,
+    "version_name": "2.3.5"
+  },
+
+  "com.xproguard.firewall": {
+    "version_code": 59,
+    "version_name": "5.0.9"
+  },
+
+  "com.proxyman.proxymanandroid": {
+    "version_code": 77,
+    "version_name": "1.36.0"
+  },
+
+  "com.liuzho.file.explorer": {
+    "version_code": 320,
+    "version_name": "v2.0.0.6"
   }
 }
